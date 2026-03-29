@@ -1,0 +1,83 @@
+Python
+JavaScript
+TypeScript
+Java
+C#
+C++
+C
+Go
+Rust
+Kotlin
+Swift
+PHP
+Ruby
+Dart
+Scala
+Elixir
+Haskell
+Lua
+Objective-C
+Erlang
+SQL
+Bash
+PowerShell
+React
+Next.js
+Vue
+Nuxt
+Angular
+Svelte
+Spring Boot
+Hibernate
+ASP.NET Core
+Django
+Flask
+FastAPI
+Ruby on Rails
+Laravel
+NestJS
+Express.js
+GraphQL
+gRPC
+WebSocket
+Docker
+Kubernetes
+Terraform
+GitHub Actions
+Jenkins
+Nginx
+Apache Kafka
+RabbitMQ
+Redis
+PostgreSQL
+MySQL
+MongoDB
+Elasticsearch
+Firebase
+Supabase
+Unity
+Unreal Engine
+TensorFlow
+PyTorch
+Ubuntu
+Arch
+Debian
+Kali
+Windows
+MacOS
+Android
+VS Code
+JetBrains IDEA
+Sublime Text
+Vim
+Cursor AI
+ChatGPT
+Claude Code
+Play Framework
+Deepseek
+Gemini
+Perplexity
+Git
+Gitlab CI
+Leetcode
+Особый соус сыр
